@@ -1,0 +1,62 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Italics,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Top,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:22.97,0:01:27.98,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(330,110)}MF Ghost
+Dialogue: 0,0:01:28.46,0:01:29.06,Default,Sign,0000,0000,0000,,{\fad(200,300)\bord0\alpha&H20&\fscy48\fscx200\shad0\b1\fnArial\blur6\pos(502,300)\p1\c&H001FFF&}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:01:28.46,0:01:33.09,Default,Sign,0000,0000,0000,,{\fad(330,580)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\pos(504,298)\3c&H5B5B5B&\t(4050,4620,\blur5)}The Challenger \Nfrom England
+Dialogue: 0,0:05:26.13,0:05:29.09,Default,Sign,0000,0000,0000,,{\p1\bord0.5\yshad0\xshad1.5\fscy18\fscx139\fax-0.01\4c&H525254&\frx356\fry350\3c&H695B4E&\c&H7A9C92&\frz12.28\pos(328,222.667)}m 0.5 8 l 100 0 100 100 0 100{\p0}
+Dialogue: 0,0:05:26.13,0:05:29.09,Default,Sign,0000,0000,0000,,{\p1\bord0.5\shad0\fscy12\fscx132\fax-0.01\4c&H525254&\frx356\fry350\3c&H272410&\c&H433427&\frz12.28\pos(328,219.5)}m 0 8 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:05:26.13,0:05:29.09,Default,Sign,0000,0000,0000,,{\fnTimes New Roman\blur0.3\fs10\fax-0.11\fay0.01\fscx90\bord1\shad0\c&H9DB2AF&\3c&H252B26&\pos(326.666,218.666)\frz12.98\frx4\fry346}Odakyu Katase-Enoshima Station
+Dialogue: 0,0:06:04.84,0:06:06.80,Default,Sign,0000,0000,0000,,{\bord0\shad0\blur0.3\fsp5\fnVerdana\fs22\c&H4A443A&\pos(324.667,208)\frz1.471}Ogata Automotive Lt{\fsp1}d.
+Dialogue: 0,0:06:12.47,0:06:14.93,Default,Sign,0000,0000,0000,,{\an7\fs10\bord1.5\shad0\blur0.3\fay0.012\3c&H5A807F&\c&H56DDDA&\pos(494.667,73.333)}Qualifying Run
+Dialogue: 0,0:06:29.82,0:06:38.66,Default,Sign,0000,0000,0000,,{\an8\fnArial\fs26\fsp2\bord0.2\shad1.5\c&H5B452F&\3c&H7F736E&\4c&H6E6E70&\move(-42,62,40,62)}Ogata Automotive
+Dialogue: 0,0:07:47.94,0:07:49.90,Default,Sign,0000,0000,0000,,{\bord0\fscx90\an1\shad0\c&H8F9291&\fs16\pos(142,283)\frz346}1st Odahara Pikes Peak Official Qualifying Run
+Dialogue: 0,0:07:47.94,0:07:49.90,Default,Sign,0000,0000,0000,,{\an7\fs10\bord1.5\shad0\blur0.3\fay0.012\3c&H2F504D&\c&H56DDDA&\frz345.1\pos(469.333,143.999)}Qualifying Run
+Dialogue: 0,0:09:41.93,0:09:42.26,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:09:42.26,0:09:42.47,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:09:42.47,0:09:42.68,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:09:42.68,0:09:43.68,Default,Sign,0000,0000,0000,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:09:43.47,0:09:45.98,Default,Sign,0000,0000,0000,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:09:47.02,0:09:47.35,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:09:47.35,0:09:47.56,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:09:47.56,0:09:47.77,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:09:47.77,0:09:50.98,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 0,0:11:27.33,0:11:31.00,Default,Sign,0000,0000,0000,,{\an8\c&HAF6CBA&\bord0\shad0\fs12\blur0.3\frz3.071\pos(202.667,258)}Profile\N{\fs9}Name: ? Birthday: ? Birthplace: ?
+Dialogue: 0,0:12:45.16,0:12:50.87,Default,Sign,0000,0000,0000,,{\an8\fnArial\fs18\fax0.13\fscx72\fay0.21\bord0\shad0\c&HAAAE88&\pos(459.334,115.334)\frx0\fry10}Odawara\N\h{\fay0.19}Office
+Dialogue: 0,0:13:01.38,0:13:04.09,Default,Sign,0000,0000,0000,,{\bord1\shad0\blur0.3\fs10\pos(96,201.334)\frz358.6\3c&H535CAF&\c&H65E4E9&}Curry
+Dialogue: 0,0:13:01.38,0:13:04.09,Default,Sign,0000,0000,0000,,{\bord1\shad0\blur0.3\fs8\3c&H535CAF&\c&H65E4E9&\pos(413.333,202)\frz356.7}Beef\h\hBowl
+Dialogue: 0,0:13:01.38,0:13:04.09,Default,Sign,0000,0000,0000,,{\bord1\shad0\blur0.3\fs7\3c&H7D84CC&\c&H65E4E9&\pos(472,102.667)\frz355.3}Beef Bowl + Curry
+Dialogue: 0,0:13:01.38,0:13:04.09,Default,Sign,0000,0000,0000,,{\bord1\shad0\blur0.3\fs7\3c&H9294AD&\c&HE9E3F6&\frz355.3\pos(448.667,128.667)}Open
+Dialogue: 0,0:13:21.19,0:13:25.45,Default,Sign,0000,0000,0000,,{\an7\fs14\bord1.5\shad0\blur0.3\fax-0.1\3c&H154B41&\c&H27E8D7&\frz340\pos(339.333,24.001)}Qualifying Run {\alpha&HFF&\t(980,981,\alpha&H00&)}/ 1st Position
+Dialogue: 0,0:13:58.69,0:14:00.48,Default,Sign,0000,0000,0000,,{\bord0\shad0\blur0.3\fsp5\fnVerdana\fs22\c&H4A443A&\pos(324.667,208)\frz1.471}Ogata Automotive Lt{\fsp1}d.
+Dialogue: 0,0:14:15.25,0:14:16.71,Default,Sign,0000,0000,0000,,{\shad0\fnComic Sans MS\fs19\frz358\c&H12FAF7&\3c&H042C2B&\pos(439,210)}Koala's
+Dialogue: 0,0:14:15.25,0:14:16.71,Default,Sign,0000,0000,0000,,{\shad0\fnComic Sans MS\fs14\fax-0.7\c&H12FAF7&\3c&H042C2B&\frz48.21\frx346\fry34\pos(487.333,188.666)}March
+Dialogue: 0,0:15:17.27,0:15:22.23,Default,Sign,0000,0000,0000,,{\an8\fnArial\fscx60\fax-0.7\fs20\bord0.2\shad1.5\pos(148.667,120.667)\c&H7E7776&\3c&H7F736E&\4c&H6E6E70&\frz21.18\frx346\fry346}Ogata Automotive
+Dialogue: 0,0:16:41.93,0:16:44.39,Default,Sign,0000,0000,0000,,{\fnTimes New Roman\fscx80\bord0.1\blur0.3\xshad-3\fay0.16\fs36\pos(271.333,143.333)\3c&HC6C6C6&\c&HF7F7F7&}Asakura Komachi Road
+
